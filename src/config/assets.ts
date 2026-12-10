@@ -13,9 +13,9 @@ export const assets = {
   heroLogo: {
     src: "/icons/logo-hero.webp",
     alt: "FX99",
-    width: 500,
-    height: 185,
-    ready: false,
+    width: 336,
+    height: 134,
+    ready: true,
   },
   appIcon: {
     src: "/icons/app-icon.webp",

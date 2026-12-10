@@ -100,16 +100,34 @@ export default async function BlogPostPage({ params }: PageProps) {
               <span>{post.readingMinutes} min read</span>
             </div>
 
-            {post.coverImage ? (
-              <div className="mb-8 surface-card inline-flex p-4">
-                <Image
-                  src={post.coverImage.src}
-                  alt={post.coverImage.alt}
-                  width={120}
-                  height={120}
-                  className="h-24 w-24 rounded-2xl object-cover"
-                  priority
-                />
+            {post.coverImage || post.coverIcon ? (
+              <div className="mb-8 flex flex-wrap items-center gap-4">
+                {post.coverIcon ? (
+                  <div className="surface-card inline-flex p-3">
+                    <Image
+                      src={post.coverIcon.src}
+                      alt={post.coverIcon.alt}
+                      width={post.coverIcon.width || 120}
+                      height={post.coverIcon.height || 120}
+                      className="h-24 w-24 rounded-2xl object-cover"
+                      priority
+                      unoptimized
+                    />
+                  </div>
+                ) : null}
+                {post.coverImage ? (
+                  <div className="surface-card inline-flex max-w-full p-3 sm:p-4">
+                    <Image
+                      src={post.coverImage.src}
+                      alt={post.coverImage.alt}
+                      width={post.coverImage.width || 330}
+                      height={post.coverImage.height || 100}
+                      className="h-auto w-full max-w-[280px] object-contain sm:max-w-[330px]"
+                      priority
+                      unoptimized
+                    />
+                  </div>
+                ) : null}
               </div>
             ) : null}
 

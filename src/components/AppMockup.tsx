@@ -23,6 +23,7 @@ export function AppMockup() {
                   width={32}
                   height={32}
                   className="h-8 w-8 rounded-lg object-cover"
+                  unoptimized
                 />
               ) : (
                 <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-violet-500 to-violet-700 text-xs font-bold text-white">

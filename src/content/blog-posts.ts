@@ -14,7 +14,9 @@ export type BlogPost = {
   updated?: string;
   category: string;
   readingMinutes: number;
-  coverImage?: { src: string; alt: string };
+  coverImage?: { src: string; alt: string; width?: number; height?: number };
+  /** Optional secondary mark shown beside the cover (e.g. app icon + wordmark). */
+  coverIcon?: { src: string; alt: string; width?: number; height?: number };
   relatedHrefs?: string[];
   relatedPostSlugs?: string[];
   blocks: BlogBlock[];
@@ -371,8 +373,16 @@ export const blogPosts: BlogPost[] = [
     category: "Related apps",
     readingMinutes: 7,
     coverImage: {
-      src: "/win804/win804-game.webp",
+      src: "/win804/win804-game-header-logo.png",
+      alt: "Win804 game logo",
+      width: 330,
+      height: 100,
+    },
+    coverIcon: {
+      src: "/win804/win804-game.png",
       alt: "Win804 app icon",
+      width: 120,
+      height: 120,
     },
     relatedHrefs: ["/fx99-download/", "/blog/"],
     relatedPostSlugs: [
@@ -384,12 +394,6 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         text: "This article is a standalone blog post about Win804 — not a primary FX99 website section. It exists for readers who specifically want Win804 download guidance while browsing this independent information hub.",
-      },
-      {
-        type: "image",
-        src: "/win804/win804-game-header-logo.webp",
-        alt: "Win804 game logo",
-        caption: "Win804 branding used for orientation on this independent guide",
       },
       {
         type: "heading",

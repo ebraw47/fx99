@@ -13,6 +13,7 @@ export function HeroBrand() {
           height={assets.heroLogo.height}
           className="h-auto w-full max-w-[260px] object-contain sm:max-w-[320px]"
           priority
+          unoptimized
         />
       </div>
     );
@@ -27,6 +28,7 @@ export function HeroBrand() {
         height={80}
         className="h-16 w-16 rounded-2xl object-cover shadow-glow sm:h-20 sm:w-20"
         priority
+        unoptimized
       />
       <p className="font-display text-3xl font-semibold text-white sm:text-4xl">FX99</p>
     </div>

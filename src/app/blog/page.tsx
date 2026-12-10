@@ -28,14 +28,15 @@ export default function BlogIndexPage() {
         <div className="container-page grid gap-4 md:grid-cols-2">
           {posts.map((post) => (
             <article key={post.slug} className="surface-card overflow-hidden transition hover:border-violet-400/30">
-              {post.coverImage ? (
+              {post.coverIcon || post.coverImage ? (
                 <Link href={`/blog/${post.slug}/`} className="block border-b border-violet-500/10 bg-ink-900 p-6">
                   <Image
-                    src={post.coverImage.src}
-                    alt={post.coverImage.alt}
+                    src={(post.coverIcon || post.coverImage)!.src}
+                    alt={(post.coverIcon || post.coverImage)!.alt}
                     width={160}
                     height={160}
-                    className="h-20 w-20 rounded-2xl object-cover"
+                    className="h-20 w-20 rounded-2xl object-contain"
+                    unoptimized
                   />
                 </Link>
               ) : null}

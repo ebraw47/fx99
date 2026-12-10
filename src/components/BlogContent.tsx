@@ -50,6 +50,7 @@ export function BlogContent({ blocks }: { blocks: BlogBlock[] }) {
                 }`}
                 loading="lazy"
                 sizes="(max-width: 768px) 100vw, 420px"
+                unoptimized
               />
               {block.caption ? (
                 <figcaption className="px-1 pb-1 pt-3 text-sm text-mist-400">

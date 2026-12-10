@@ -22,6 +22,7 @@ export function Logo({ compact = false, className = "" }: LogoProps) {
         height={assets.headerLogo.height}
         className={`h-auto w-auto object-contain ${compact ? "max-h-8 sm:max-h-9" : "max-h-10"}`}
         priority
+        unoptimized
       />
     </Link>
   );

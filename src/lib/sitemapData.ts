@@ -92,12 +92,12 @@ export function getSitemapImages(): SitemapImage[] {
   const win804Post = absoluteUrl("/blog/download-win804-android/");
   const win804Images = [
     {
-      imageUrl: absoluteUrl("/win804/win804-game.webp"),
+      imageUrl: absoluteUrl("/win804/win804-game.png"),
       title: "Win804 app icon",
       caption: "Win804 game app icon on the blog download guide",
     },
     {
-      imageUrl: absoluteUrl("/win804/win804-game-header-logo.webp"),
+      imageUrl: absoluteUrl("/win804/win804-game-header-logo.png"),
       title: "Win804 logo",
       caption: "Win804 logo used in the Win804 blog article",
     },
