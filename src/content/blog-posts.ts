@@ -17,6 +17,8 @@ export type BlogPost = {
   coverImage?: { src: string; alt: string; width?: number; height?: number };
   /** Optional secondary mark shown beside the cover (e.g. app icon + wordmark). */
   coverIcon?: { src: string; alt: string; width?: number; height?: number };
+  /** Hero referral CTA label (first viewport). */
+  ctaLabel?: string;
   relatedHrefs?: string[];
   relatedPostSlugs?: string[];
   blocks: BlogBlock[];
@@ -384,6 +386,7 @@ export const blogPosts: BlogPost[] = [
       width: 120,
       height: 120,
     },
+    ctaLabel: "Download Win804",
     relatedHrefs: ["/fx99-download/", "/blog/"],
     relatedPostSlugs: [
       "fx99-apk-android-safety-checklist",
