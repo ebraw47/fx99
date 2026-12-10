@@ -25,10 +25,11 @@ export default function AffiliateDisclosurePage() {
         <div className="container-page max-w-3xl space-y-5 body-muted">
           <p>
             Some links on this website are referral links. If you click a primary
-            CTA such as “Download FX99”, “Play FX99” or “Download Win804” and
-            later register or take a qualifying action on the destination
-            platform, this website may earn a commission at no additional cost to
-            you beyond the destination’s own pricing and terms.
+            CTA such as “Download FX99”, “Play FX99”, or referral buttons inside
+            blog articles (including the separate Win804 guide) and later register
+            or take a qualifying action on the destination platform, this website
+            may earn a commission at no additional cost to you beyond the
+            destination’s own pricing and terms.
           </p>
           <p>
             Referral destinations open in a new browser tab and use{" "}

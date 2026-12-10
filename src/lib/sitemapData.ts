@@ -1,5 +1,6 @@
 import { assets } from "@/config/assets";
 import { allIndexableRoutes, siteConfig } from "@/config/site";
+import { getAllBlogPosts } from "@/content/blog-posts";
 
 const origin = () => siteConfig.url.replace(/\/$/, "");
 
@@ -26,17 +27,28 @@ export type SitemapImage = {
 export function getSitemapPages(now = new Date()): SitemapPage[] {
   const lastmod = now.toISOString();
 
-  return allIndexableRoutes.map((path) => ({
+  const core = allIndexableRoutes.map((path) => ({
     loc: absoluteUrl(path),
     lastmod,
-    changefreq: path === "/" ? "weekly" : "monthly",
+    changefreq: (path === "/" || path === "/blog/" ? "weekly" : "monthly") as SitemapPage["changefreq"],
     priority:
       path === "/"
         ? "1.0"
         : path.startsWith("/fx99-")
           ? "0.8"
-          : "0.5",
+          : path === "/blog/"
+            ? "0.7"
+            : "0.5",
   }));
+
+  const posts = getAllBlogPosts().map((post) => ({
+    loc: absoluteUrl(`/blog/${post.slug}/`),
+    lastmod: post.updated || post.date,
+    changefreq: "monthly" as const,
+    priority: post.slug === "download-win804-android" ? "0.55" : "0.65",
+  }));
+
+  return [...core, ...posts];
 }
 
 export function getSitemapImages(): SitemapImage[] {
@@ -77,17 +89,17 @@ export function getSitemapImages(): SitemapImage[] {
     });
   }
 
-  const win804Page = absoluteUrl("/win804-download/");
+  const win804Post = absoluteUrl("/blog/download-win804-android/");
   const win804Images = [
     {
       imageUrl: absoluteUrl("/win804/win804-game.webp"),
       title: "Win804 app icon",
-      caption: "Win804 game app icon on the download guide",
+      caption: "Win804 game app icon on the blog download guide",
     },
     {
       imageUrl: absoluteUrl("/win804/win804-game-header-logo.webp"),
       title: "Win804 logo",
-      caption: "Win804 header logo used on the download page",
+      caption: "Win804 logo used in the Win804 blog article",
     },
     {
       imageUrl: absoluteUrl("/win804/win804-game-login.webp"),
@@ -103,7 +115,7 @@ export function getSitemapImages(): SitemapImage[] {
 
   for (const image of win804Images) {
     items.push({
-      pageUrl: win804Page,
+      pageUrl: win804Post,
       ...image,
     });
   }

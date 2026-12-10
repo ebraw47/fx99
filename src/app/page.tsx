@@ -8,6 +8,7 @@ import { Hero } from "@/components/Hero";
 import { InstallationGuide } from "@/components/InstallationGuide";
 import { WhyUseUs } from "@/components/WhyUseUs";
 import { faqItems } from "@/content/faq";
+import { RelatedArticles } from "@/components/RelatedArticles";
 import { siteConfig } from "@/config/site";
 
 export default function HomePage() {
@@ -95,6 +96,12 @@ export default function HomePage() {
       <InstallationGuide />
       <AccountLinks />
       <WhyUseUs />
+
+      <RelatedArticles
+        pagePath="/"
+        title="Latest FX99 blog guides"
+        description="Original articles for installation safety, wallets and login help. Related-app notes such as Win804 stay in the blog section only."
+      />
 
       <section className="section-pad border-y border-violet-500/10" aria-labelledby="faq-heading">
         <div className="container-page">

@@ -18,14 +18,14 @@ export const faqItems: FaqItem[] = [
     category: "general",
     question: "Where can I find FX99 app information?",
     answer:
-      "You can review structured FX99 app information on this site’s App Information, Download Guide, Login and Registration pages. Pakistan deposit and withdrawal methods covered here are JazzCash and EasyPaisa. For live lobby details and current terms, confirm on the external FX99 destination linked from our referral buttons.",
+      "You can review structured FX99 app information on this site’s App Information, Download Guide, Login and Registration pages, plus the Blog section for deeper articles such as the Android safety checklist and JazzCash/EasyPaisa wallet guide. For live lobby details and current terms, confirm on the external FX99 destination linked from our referral buttons.",
   },
   {
     id: "how-install",
     category: "install",
     question: "How can I install the Android application?",
     answer:
-      "If the operator provides an Android APK, the usual process is: open the official or referral destination on your phone, locate the authentic download action, download the package, allow installation from that source only if you trust it, then install and open the app. Exact buttons and file names can change, so follow the on-screen steps at the destination and our Download Guide for general Android security checks.",
+      "If the operator provides an Android APK, the usual process is: open the official or referral destination on your phone, locate the authentic download action, download the package, allow installation from that source only if you trust it, then install and open the app. Exact buttons and file names can change, so follow the Download Guide and the FX99 APK Android safety checklist blog post for security checks.",
   },
   {
     id: "android-requirements",

@@ -6,12 +6,16 @@ const cards = [
     title: "FX99 Login",
     description:
       "Step-by-step account access guidance, common login problems and safety checks before entering credentials.",
+    blogHref: "/blog/fx99-login-problems-pakistan/",
+    blogLabel: "Login problems article",
   },
   {
     href: "/fx99-register/",
     title: "FX99 Registration",
     description:
       "How registration typically works, eligibility reminders and what to confirm before creating an account.",
+    blogHref: "/blog/fx99-jazzcash-easypaisa-wallet-guide/",
+    blogLabel: "Wallet guide after signup",
   },
 ];
 
@@ -46,6 +50,17 @@ export function AccountLinks() {
               <span className="mt-5 inline-flex text-sm font-semibold text-violet-300">
                 Open guide →
               </span>
+            </Link>
+          ))}
+        </div>
+        <div className="mt-6 flex flex-col gap-3 text-center sm:flex-row sm:justify-center">
+          {cards.map((card) => (
+            <Link
+              key={card.blogHref}
+              href={card.blogHref}
+              className="text-sm font-semibold text-violet-300 hover:text-violet-200 focus-ring rounded"
+            >
+              {card.blogLabel} →
             </Link>
           ))}
         </div>

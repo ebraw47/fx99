@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { PageHero } from "@/components/PageHero";
 import { ReferralButton } from "@/components/ReferralButton";
+import { RelatedArticles } from "@/components/RelatedArticles";
 import { faqItems } from "@/content/faq";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
@@ -47,7 +48,11 @@ export default function Fx99RegisterPage() {
             </p>
             <p>
               After registration, deposits and withdrawals can be completed with
-              JazzCash and EasyPaisa through the FX99 account cashier.
+              JazzCash and EasyPaisa through the FX99 account cashier. See the{" "}
+              <Link href="/blog/fx99-jazzcash-easypaisa-wallet-guide/" className="text-violet-300 underline-offset-2 hover:underline">
+                JazzCash and EasyPaisa wallet guide
+              </Link>{" "}
+              for practical checks before you send money.
             </p>
             <p className="text-sm text-mist-400">{siteConfig.ageNotice}</p>
             <p className="text-sm text-mist-400">{siteConfig.legalNotice}</p>
@@ -81,6 +86,8 @@ export default function Fx99RegisterPage() {
           </div>
         </div>
       </section>
+
+      <RelatedArticles pagePath="/fx99-register/" />
     </>
   );
 }

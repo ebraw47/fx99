@@ -30,15 +30,14 @@ export const primaryNav: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "App Information", href: "/fx99-app/" },
   { label: "Download Guide", href: "/fx99-download/" },
-  { label: "Win804", href: "/win804-download/" },
   { label: "Login Guide", href: "/fx99-login/" },
+  { label: "Blog", href: "/blog/" },
   { label: "FAQ", href: "/fx99-faq/" },
 ];
 
 export const secondaryNav: NavItem[] = [
   { label: "Registration", href: "/fx99-register/" },
   { label: "Updates", href: "/fx99-update/" },
-  { label: "Download Win804", href: "/win804-download/" },
   { label: "About", href: "/about/" },
   { label: "Contact", href: "/contact/" },
 ];
@@ -57,7 +56,7 @@ export const allIndexableRoutes = [
   "/fx99-register/",
   "/fx99-update/",
   "/fx99-faq/",
-  "/win804-download/",
+  "/blog/",
   "/about/",
   "/contact/",
   "/privacy-policy/",

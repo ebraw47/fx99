@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { PageHero } from "@/components/PageHero";
 import { ReferralButton } from "@/components/ReferralButton";
+import { RelatedArticles } from "@/components/RelatedArticles";
 import { faqItems } from "@/content/faq";
 import { buildMetadata } from "@/lib/seo";
 
@@ -58,6 +59,9 @@ export default function Fx99UpdatePage() {
               <Link href="/fx99-download/" className="btn-secondary">
                 Installation guide
               </Link>
+              <Link href="/blog/how-to-update-fx99-apk-safely/" className="btn-secondary">
+                Update blog guide
+              </Link>
             </div>
           </div>
         </div>
@@ -70,7 +74,11 @@ export default function Fx99UpdatePage() {
             <p className="mt-3 text-sm text-mist-300">
               No verified FX99 version history is published on this website at
               this time. Changelog entries will appear here only when actual
-              release notes can be confirmed.
+              release notes can be confirmed. Until then, follow the{" "}
+              <Link href="/blog/how-to-update-fx99-apk-safely/" className="text-violet-300 underline-offset-2 hover:underline">
+                safe update blog guide
+              </Link>
+              .
             </p>
           </div>
           <h2 className="heading-lg mt-10">Update FAQ</h2>
@@ -79,6 +87,8 @@ export default function Fx99UpdatePage() {
           </div>
         </div>
       </section>
+
+      <RelatedArticles pagePath="/fx99-update/" />
     </>
   );
 }

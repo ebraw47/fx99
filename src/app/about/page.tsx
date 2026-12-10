@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
+import { RelatedArticles } from "@/components/RelatedArticles";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
 
@@ -47,11 +48,18 @@ export default function AboutPage() {
             page.
           </p>
           <p className="text-sm text-mist-400">{siteConfig.legalNotice}</p>
-          <Link href="/contact/" className="btn-secondary inline-flex">
-            Contact us
-          </Link>
+          <div className="flex flex-col gap-3 sm:flex-row">
+            <Link href="/contact/" className="btn-secondary inline-flex">
+              Contact us
+            </Link>
+            <Link href="/blog/" className="btn-secondary inline-flex">
+              Read the blog
+            </Link>
+          </div>
         </div>
       </section>
+
+      <RelatedArticles pagePath="/about/" />
     </>
   );
 }

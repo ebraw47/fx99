@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { PageHero } from "@/components/PageHero";
 import { ReferralButton } from "@/components/ReferralButton";
+import { RelatedArticles } from "@/components/RelatedArticles";
 import { faqItems } from "@/content/faq";
 import { buildMetadata } from "@/lib/seo";
 
@@ -82,6 +83,12 @@ export default function Fx99LoginPage() {
               <Link href="/fx99-register/" className="btn-secondary">
                 Need to register?
               </Link>
+              <Link
+                href="/blog/fx99-login-problems-pakistan/"
+                className="text-sm font-semibold text-violet-300 hover:text-violet-200 focus-ring rounded"
+              >
+                Read login problems blog →
+              </Link>
             </div>
           </aside>
         </div>
@@ -106,6 +113,8 @@ export default function Fx99LoginPage() {
           </div>
         </div>
       </section>
+
+      <RelatedArticles pagePath="/fx99-login/" />
     </>
   );
 }

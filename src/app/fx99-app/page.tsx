@@ -5,6 +5,7 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 import { FeatureCards } from "@/components/FeatureCards";
 import { PageHero } from "@/components/PageHero";
 import { ReferralButton } from "@/components/ReferralButton";
+import { RelatedArticles } from "@/components/RelatedArticles";
 import { faqItems } from "@/content/faq";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
@@ -54,6 +55,9 @@ export default function Fx99AppPage() {
             <Link href="/fx99-download/" className="btn-secondary">
               Installation guide
             </Link>
+            <Link href="/blog/fx99-apk-or-mobile-browser/" className="btn-secondary">
+              APK vs browser
+            </Link>
           </div>
         </div>
       </section>
@@ -69,6 +73,8 @@ export default function Fx99AppPage() {
           </div>
         </div>
       </section>
+
+      <RelatedArticles pagePath="/fx99-app/" />
     </>
   );
 }

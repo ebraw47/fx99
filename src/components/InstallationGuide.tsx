@@ -61,10 +61,13 @@ export function InstallationGuide() {
               </li>
             ))}
           </ul>
-          <div className="mt-5 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <ReferralButton>Download FX99</ReferralButton>
             <Link href="/fx99-download/" className="btn-secondary">
               Full download guide
+            </Link>
+            <Link href="/blog/fx99-apk-android-safety-checklist/" className="btn-secondary">
+              Safety checklist article
             </Link>
           </div>
         </div>

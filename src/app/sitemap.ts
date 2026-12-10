@@ -7,8 +7,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: page.loc,
     lastModified: page.lastmod,
     changeFrequency: page.changefreq,
-    priority: page.loc.includes("/win804-download")
-      ? 0.7
-      : Number(page.priority),
+    priority: Number(page.priority),
   }));
 }

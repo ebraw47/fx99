@@ -4,6 +4,7 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 import { InstallationGuide } from "@/components/InstallationGuide";
 import { PageHero } from "@/components/PageHero";
 import { ReferralButton } from "@/components/ReferralButton";
+import { RelatedArticles } from "@/components/RelatedArticles";
 import { appInfo } from "@/config/app-info";
 import { faqItems } from "@/content/faq";
 import { buildMetadata } from "@/lib/seo";
@@ -44,7 +45,16 @@ export default function Fx99DownloadPage() {
             <p>
               Before installing anything, confirm that your phone can install
               apps from the chosen source and that you are comfortable with the
-              destination URL. This website does not distribute APK binaries.
+              destination URL. This website does not distribute APK binaries. For
+              a deeper checklist, read the{" "}
+              <Link href="/blog/fx99-apk-android-safety-checklist/" className="text-violet-300 underline-offset-2 hover:underline">
+                FX99 APK Android safety checklist
+              </Link>{" "}
+              and the{" "}
+              <Link href="/blog/fx99-apk-or-mobile-browser/" className="text-violet-300 underline-offset-2 hover:underline">
+                APK vs mobile browser guide
+              </Link>
+              .
             </p>
             <p className="text-sm text-mist-400">{siteConfig.legalNotice}</p>
           </div>
@@ -88,12 +98,19 @@ export default function Fx99DownloadPage() {
             <div className="mt-6">
               <FAQAccordion items={faqs} />
             </div>
-            <Link href="/fx99-update/" className="btn-secondary mt-6 inline-flex">
-              Check update guidance
-            </Link>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <Link href="/fx99-update/" className="btn-secondary inline-flex">
+                Check update guidance
+              </Link>
+              <Link href="/blog/how-to-update-fx99-apk-safely/" className="btn-secondary inline-flex">
+                Safe update blog post
+              </Link>
+            </div>
           </div>
         </div>
       </section>
+
+      <RelatedArticles pagePath="/fx99-download/" />
     </>
   );
 }

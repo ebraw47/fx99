@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { FaqSearch } from "@/components/FaqSearch";
 import { PageHero } from "@/components/PageHero";
+import { RelatedArticles } from "@/components/RelatedArticles";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
@@ -25,6 +26,8 @@ export default function Fx99FaqPage() {
           <FaqSearch />
         </div>
       </section>
+
+      <RelatedArticles pagePath="/fx99-faq/" />
     </>
   );
 }
