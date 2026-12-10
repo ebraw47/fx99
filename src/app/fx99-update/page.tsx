@@ -26,6 +26,7 @@ export default function Fx99UpdatePage() {
         title="FX99 update information and version guidance"
         description="How to approach FX99 APK updates responsibly when exact version history is not independently verified on this site."
         crumbs={[{ label: "Updates" }]}
+        ctaLabel="Download FX99"
       />
 
       <section className="section-pad">

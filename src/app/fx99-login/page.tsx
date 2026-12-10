@@ -53,6 +53,7 @@ export default function Fx99LoginPage() {
         title="FX99 login and account access information"
         description="Clear guidance for visitors searching FX99 Login in Pakistan, with emphasis on safe credential handling."
         crumbs={[{ label: "Login Guide" }]}
+        ctaLabel="Download FX99"
       />
 
       <section className="section-pad">

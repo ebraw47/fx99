@@ -19,6 +19,7 @@ export default function Fx99FaqPage() {
         title="Expanded FX99 questions and answers"
         description="Categorized, searchable FAQ content written for Pakistan-focused FX99 APK and account queries."
         crumbs={[{ label: "FAQ" }]}
+        ctaLabel="Download FX99"
       />
 
       <section className="section-pad">

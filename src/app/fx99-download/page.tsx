@@ -29,6 +29,7 @@ export default function Fx99DownloadPage() {
         title="FX99 download information and Android installation guidance"
         description="Practical installation considerations for FX99 APK searches in Pakistan — without fake download counters or unsupported safety claims."
         crumbs={[{ label: "Download Guide" }]}
+        ctaLabel="Download FX99"
       />
 
       <section className="section-pad">

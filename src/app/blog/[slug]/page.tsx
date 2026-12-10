@@ -83,6 +83,11 @@ export default async function BlogPostPage({ params }: PageProps) {
           { label: "Blog", href: "/blog/" },
           { label: post.title },
         ]}
+        ctaLabel={
+          post.slug === "download-win804-android"
+            ? "Download Win804"
+            : "Download FX99"
+        }
       />
 
       <article className="section-pad">

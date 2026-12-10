@@ -29,6 +29,7 @@ export default function Fx99AppPage() {
         title="FX99 app overview and verified information themes"
         description="A dedicated app information page for visitors comparing FX99 APK search results with a clearer, independent overview."
         crumbs={[{ label: "FX99 App" }]}
+        ctaLabel="Download FX99"
       />
 
       <section className="section-pad">

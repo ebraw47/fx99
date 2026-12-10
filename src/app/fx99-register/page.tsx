@@ -35,6 +35,7 @@ export default function Fx99RegisterPage() {
         title="FX99 registration information and account setup guidance"
         description="A distinct registration-intent page for visitors who need signup orientation rather than login troubleshooting."
         crumbs={[{ label: "Registration" }]}
+        ctaLabel="Download FX99"
       />
 
       <section className="section-pad">
